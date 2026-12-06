@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VeboTV Box</string>
+    <string name="tab_live">Đang diễn ra</string>
+    <string name="tab_upcoming">Sắp diễn ra</string>
+    <string name="tab_schedule">Lịch trình</string>
+    <string name="btn_refresh">Làm mới</string>
+    <string name="btn_domain">Tên miền</string>
+</resources>

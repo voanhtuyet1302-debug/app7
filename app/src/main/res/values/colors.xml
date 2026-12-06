@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_screen">#0B1219</color>
+    <color name="bg_header">#111C26</color>
+    <color name="bg_card">#162432</color>
+    <color name="bg_card_focused">#1E3347</color>
+    <color name="accent_green">#00E676</color>
+    <color name="accent_gold">#FFD54F</color>
+    <color name="live_red">#FF1744</color>
+    <color name="badge_time">#26384C</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0BEC5</color>
+</resources>

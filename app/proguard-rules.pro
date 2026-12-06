@@ -1,0 +1,2 @@
+-keep class com.vebotv.box.** { *; }
+-dontwarn okhttp3.**
